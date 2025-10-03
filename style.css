@@ -1,0 +1,123 @@
+/* color scheme: hexcodes (lightest to darkest)
+#EDE0D4
+#E6CCB2
+#DDB892
+#B08968
+#9C6644
+#7F5539 
+https://coolors.co/palette/ede0d4-e6ccb2-ddb892-b08968-7f5539-9c6644 */
+
+*{
+    box-sizing: border-box;
+}
+
+@media not print {nav{ h4{
+    margin:0%;
+    padding:1% 1%;
+    background-color: #7F5539;
+    text-decoration:none;
+    text-transform:uppercase;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    width:100%;
+    a{
+        text-decoration:none;
+        color:#E6CCB2;
+    }}
+}
+}
+
+body{
+    background-color:#EDE0D4;
+    color:black;
+    margin:0%;
+
+    a{
+        color:#9C6644;
+        text-decoration:none;
+    }
+}
+
+header{
+    text-align:center;
+}
+
+#headertitle{
+    background-color:#7F5539;
+    color:white;
+    padding: 0.5% 0.25%;
+    text-transform:capitalize;
+
+}
+
+#authorbio{
+    background-color:#9C6644;
+    color:#EDE0D4;
+    padding: 1% 1%;
+
+img{
+    width:5%;
+    margin: 0%;
+    padding: 0% 0%;
+}
+a{
+    text-decoration: none;
+    color:#f7f6f4;
+}
+a:hover{
+    color:#E6CCB2;
+}
+h2{
+    color: white;
+    margin-top:0%; 
+}
+}
+
+.bodytext{
+    padding: 0.5% 0.5%;
+}
+
+img{
+   width:20%;
+   height:20;
+   margin:0.25%;
+   padding: 0% 0%;
+   border-radius:0%;
+   border-style: solid;
+   border-color:#7F5539;
+    
+}
+
+.bodytext{
+    h2{
+        text-transform:capitalize;
+        text-decoration:underline;
+        margin:0%;
+    }
+
+}
+
+ @media (hover) {img:hover{
+    box-shadow: 4px 6px 15px #B08968;}}
+
+.columnimages{
+    width: 100%;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    align-items: center;
+    padding: 0.25% 0.25%;
+}
+
+.soloimage{
+    text-align:center;
+}
+
+footer{
+    margin:0%;
+    padding: 1% 1%;
+    border-top: 3px solid #7F5539;
+}
+
+
